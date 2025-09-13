@@ -422,7 +422,7 @@ async function main() {
     }
 }
 
-module.exports = MoondreamEmbeddings;
+module.exports = { MoondreamEmbeddings, DatabaseManager };
 if (require.main === module) {
     main();
 }
